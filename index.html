@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazone Clone</title>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+
+  <div class="navBar-Main-div">
+
+       <div>
+        <img  height="60" src="./picutue/Screenshot 2026-05-13 111950.png" alt="">
+       </div>
+       
+       <!-- amazone logo end  ------------------------- -------------------------- ! -->
+
+       <div class="Location-text">
+              
+            <div class="locaton-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <span>Deliver to</span>
+              <span>Pakistan</span>
+            </div>
+
+
+       </div>
+    
+
+        <!-- locaton icon text end ------------------------- -------------------------- ! -->
+
+        <div class="threePack-dropdown">
+
+          <select name="" id=""  class="dropdown">
+            <option value="">All</option>
+            <option value="">Baki bad ma Add karain gy</option>
+          </select>
+
+        <input type="text" class="input" placeholder="Search Amazone">
+
+        <button class="search-icon"><i class="fa fa-search" aria-hidden="true"></i></button>
+        </div>
+
+
+
+           <!-- drowdown input icon end ------------------------- -------------------------- ! -->
+
+
+
+           <div>
+
+               <img class="flag" width="20" height="20" src="./picutue/206626.png" alt="">
+
+               <select  class="EN-selector">
+                <option value="">EN </option>
+                <option value="">Baki bad ma Add karain gy</option>
+               </select>
+      
+
+           </div>
+
+
+           <!-- americon flag drowpdown end ------------------------- -------------------------- ! -->
+
+       
+       <div class="hello-singin">
+              
+
+            <div>
+              <span>Hello, sing in</span>
+              <span>Accounts & Lists</span>
+            </div>
+
+
+       </div>
+
+
+      
+      <!-- Hello sing  drowpdown end ------------------------- -------------------------- ! -->
+
+
+          <div class="hello-singin">
+              
+
+            <div>
+              <span>Return</span>
+              <span>& Orders</span>
+            </div>
+
+
+       </div>
+
+
+        <!-- Return & Orders end ------------------------- -------------------------- ! -->
+
+        <div>
+          <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+          <span>Cart</span>
+        </div>
+
+
+  </div>
+
+  
+        <!-- navBar-Main-div end ------------------------- -------------------------- ! -->
+    
+
+     <div  class="Second-navbar">
+
+         <div onclick="show()" class="hamburger" >
+              <i class="fa-solid fa-bars"></i>
+             <span >All</span>
+         </div>
+
+
+         <div class="navbar-list" >
+             <ul class="list">
+                <li>Today's Deals</li>
+                <li>Gift Cards</li>
+                <li>Sell</li>
+                <li>Registry</li>
+                <li>Prime vedio</li>
+                <li>Customer Service</li>
+              </ul>
+         </div>
+         
+
+          <div class="flash-sale">
+            <span>Flash Sale — Limited Time!</span>
+          </div>
+
+
+
+
+           <div class="main-div">
+
+  
+           <div class="background-box">
+            <span id="hrs">00</span>
+                  <p class="box">Hours</p>
+           </div>
+
+           <div class="background-box">
+            <span id="min">00</span>
+                  <p class="box">Min</p>
+           </div>
+
+
+           <div class="background-box">
+          <span id="sec">00</span>
+                   <p class="box">Second</p>
+    
+           </div>
+
+      
+
+
+           </div>
+
+
+
+           
+         <div class="control">
+
+        <button onclick="Pause()" type="button" id="Pause" >pause</button>
+        <button type="button" id="reset" onclick="resetbtn()">reset</button>
+
+
+         </div>
+
+  </div>
+
+</div>
+
+
+<!--                        navbar End ------------------------------------------------------------------------------- -->
+
+
+<!--                        humbuger start------------------------------------------------- -->
+
+
+<div id="overlay" onclick="closebtn()"></div>
+
+
+
+
+<div id="hamburger_show">
+      <i class="fa-solid fa-bars"></i>
+
+        <div class="sign_in">
+          <span class="person_icon" ><i class="fa-solid fa-user person-icon"></i></span>
+          <b class="person_icon_text" >Hello, sign in</b>
+        </div>
+
+
+          <div>
+            <h1 class="heading">Digital Content & Devices</h1>
+          </div>
+
+
+
+
+
+          <div >
+             <ul class="list_hamburger" >
+                <li>Today's Deals</li>
+                <li>Gift Cards</li>
+                <li>Sell</li>
+                <li>Registry</li>
+                <li>Prime vedio</li>
+                <li>Customer Service</li>
+              </ul>
+         </div>
+         
+       
+       <i class="fa-solid fa-x" onclick="closebtn()"></i>
+    
+     
+
+
+</div>
+
+<!------------------------------------------ Hamburger END ---------------------------------------------- -->
+
+<!------------------------------------     Hero sec slide bar ---------------------------------------- -->
+   
+<div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img class="d-block w-100" src="./picutue/slidebar1.jpg" alt="First slide">
+    </div>
+    <div class="carousel-item">
+      <img class="d-block w-100" src="./picutue/slidebar2.jpg" alt="Second slide">
+    </div>
+    <div class="carousel-item">
+      <img class="d-block w-100" src="./picutue/slidebar3.jpg" alt="Third slide">
+    </div>
+    <!-- <div class="carousel-item">
+      <img class="d-block w-100" src="./picutue/slidebar4.jpg" alt="Third slide">
+    </div> -->
+  </div>
+<!-- Prev -->
+<button class="carousel-control-prev" type="button" 
+data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+</button>
+
+<!-- Next -->
+<button class="carousel-control-next" type="button" 
+data-bs-target="#carouselExampleControls" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+</button>
+</div>
+
+<!-- ---------------------------------------------------cousel END ------------------------------------------------->
+
+
+<div class="Main-box">
+
+        <div class="box1">
+
+        <span>Get your game on</span>
+        <img width="290px"  height="300px"  src="./picutue/game.jpg" alt="">
+        <a href="#">shop gaming</a>
+        </div>
+
+
+           <!-- cart no1 -------------------------------- -->
+
+     
+        
+       <div class="box1">
+
+
+        <span>Shop Fashion for less</span>
+
+        <div class="nested-box1">
+          
+        <div>
+          <img width="130px" height="110px" src="./picutue/mini1.jpg" alt=""> 
+          <p>jeans under $50</p>
+        </div>
+
+
+          <div>
+          <img width="130px" height="110px" src="./picutue/mini2.jpg" alt="">
+          <p>Tops under $20</p>
+         </div>
+
+      
+      </div>
+         
+
+      <div class="nested-box1">
+  
+        <div>
+          <img width="130px" height="110px" src="./picutue/mini3.jpg" alt="">
+          <p>Dress under $30</p>
+        </div>
+        <div>
+          <img width="130px" height="110px" src="./picutue/shoz.jpg" alt="">
+          <p>shoes under $50</p>
+        </div>
+
+     </div>
+
+
+     <a href="#">see all deals</a> 
+
+
+
+      </div>
+
+        <!-- cart no 2 ------------------------------------------------ -->
+
+
+
+
+
+       
+          
+       <div class="box1">
+
+
+        <span>New home arrivals under $50</span>
+
+        <div class="nested-box1">
+          
+        <div>
+          <img width="130px" height="110px"  src="./picutue/31.jpg" alt=""> 
+          <p>Kitchan & Dining</p>
+        </div>
+
+
+          <div>
+          <img  width="130px" height="110px" src="./picutue/32.jpg" alt="">
+          <p>Home improvement</p>
+         </div>
+
+      
+      </div>
+         
+
+      <div class="nested-box1">
+  
+        <div>
+          <img width="130px" height="110px" src="./picutue/33.jpg" alt="">
+          <p>decor</p>
+        </div>
+        <div>
+          <img width="130px" height="110px" src="./picutue/34.jpg" alt="">
+          <p>Bedding & bath</p>
+        </div>
+
+     </div>
+
+
+     <a href="#">shop the latest from Home</a> 
+
+
+
+      </div>
+
+
+
+
+      <!-- cart no 3------------------------------------------------------ -->
+        <div class="box1">
+
+
+        <span>Grilling must-haves for Dads</span>
+
+        <div class="nested-box1">
+          
+        <div>
+          <img width="130px" height="110px" src="./picutue/41.jpg" alt=""> 
+          <p>Grilling pans</p>
+        </div>
+
+
+          <div>
+          <img width="130px" height="110px" src="./picutue/42.jpg" alt="">
+          <p>Aprons</p>
+         </div>
+
+      
+      </div>
+         
+
+      <div class="nested-box1">
+  
+        <div>
+          <img width="130px" height="110px"  src="./picutue/43.jpg" alt="">
+          <p>Grilling tool</p>
+        </div>
+        <div>
+          <img width="130px" height="110px" src="./picutue/44.jpg" alt="">
+          <p>Gloves</p>
+        </div>
+
+     </div>
+
+
+     <a href="#">shops Father days gifts</a> 
+
+
+
+      </div>
+
+</div>
+
+
+
+<!------------------------------------------ 1st box line end ---------------------------------------------- -->
+
+
+
+
+<div class="Main-box2">
+
+        <div class="box1">
+
+        <span class="spanlast">Top categories in Kitchen appliances</span>
+        <img width="100px"  height="100px"  src="./picutue/3rdlinepic1.jpg" alt="">
+        <a href="#">Expolre all product the kitchan</a>
+        </div>
+
+
+           <!-- cart no1 -------------------------------- -->
+
+     
+        
+       <div class="box1">
+
+
+        <span>Shop Father's Day deals</span>
+
+        <div class="nested-box1">
+          
+        <div>
+          <img width="130px" height="110px" src="./picutue/a.jpg" alt=""> 
+          <p>appreal</p>
+        </div>
+
+
+          <div>
+          <img width="130px" height="110px" src="./picutue/b.jpg" alt="">
+          <p>personal care</p>
+         </div>
+
+      
+      </div>
+         
+
+      <div class="nested-box1">
+  
+        <div>
+          <img width="130px" height="110px" src="./picutue/c.jpg" alt="">
+          <p>Tech</p>
+        </div>
+        <div>
+          <img width="130px" height="110px" src="./picutue/d.jpg" alt="">
+          <p>shoes</p>
+        </div>
+
+     </div>
+
+
+     <a href="#">Expolre more gifts</a> 
+
+
+
+      </div>
+
+        <!-- cart no 2 ------------------------------------------------ -->
+
+
+
+
+
+       
+          
+       <div class="box1">
+
+
+        <span>Fashion trends you like</span>
+
+        <div class="nested-box1">
+          
+        <div>
+          <img width="130px" height="110px"  src="./picutue/aa.jpg" alt=""> 
+          <p>Dreses</p>
+        </div>
+
+
+          <div>
+          <img  width="130px" height="110px" src="./picutue/bb.jpg" alt="">
+          <p>Knits</p>
+         </div>
+
+      
+      </div>
+         
+
+      <div class="nested-box1">
+  
+        <div>
+          <img width="130px" height="110px" src="./picutue/cc.jpg" alt="">
+          <p>jeckets</p>
+        </div>
+        <div>
+          <img width="130px" height="110px" src="./picutue/dd.jpg" alt="">
+          <p>jewelry</p>
+        </div>
+
+     </div>
+
+
+     <a href="#">Explore more</a> 
+
+
+
+      </div>
+
+
+
+
+      <!-- cart no 3------------------------------------------------------ -->
+
+        <div class="box1">
+
+
+        <span class="spanlast">Easy updates for elevated spaces</span>
+
+        <div class="nested-box1">
+          
+        <div>
+          <img width="130px" height="110px" src="./picutue/aaa.jpg" alt=""> 
+          <p>basket & hampers</p>
+        </div>
+
+
+          <div>
+          <img width="130px" height="110px" src="./picutue/bbb.jpg" alt="">
+          <p>hardware</p>
+         </div>
+
+      
+      </div>
+         
+
+      <div class="nested-box1">
+  
+        <div>
+          <img width="130px" height="110px"  src="./picutue/ccc.jpg" alt="">
+          <p>accent furniture</p>
+        </div>
+        <div>
+          <img width="130px" height="110px" src="./picutue/ddd.jpg" alt="">
+          <p>wallpaper & piant</p>
+        </div>
+
+     </div>
+
+
+     <a href="#">shops home products</a> 
+
+
+
+      </div>
+
+</div>
+
+<!----------------------------------------------------- cart end ---------------------------------------------------------------->
+
+
+<!--------------------------------------------------- Horizental scroll bar --------------------------------------- -->
+
+
+<div class="scroll-container">
+
+ <h5>More items to consider <a href="#">see more</a></h5>
+
+
+ <div class="scroll-wapper">
+
+    <button class="arrow-left" onclick="moveLeft()">❮</button>
+
+      <div class="scroll-img">
+
+        <img src="./picutue/pic1.jpg" alt="">
+         <img src="./picutue/pic2.jpg" alt="">
+          <img src="./picutue/pic3.jpg" alt="">
+           <img src="./picutue/pic4.jpg" alt="">
+            <img src="./picutue/pic5.jpg" alt="">
+             <img src="./picutue/pic6.jpg" alt="">
+              <img src="./picutue/pic7.jpg" alt="">
+               <img src="./picutue/pic8.jpg" alt="">
+                <img src="./picutue/pic9.jpg" alt="">
+                 <img src="./picutue/pic10.jpg" alt="">
+                  <img src="./picutue/pic10.jpg" alt="">
+                   <img src="./picutue/pic10.jpg" alt="">
+                    <img src="./picutue/pic10.jpg" alt="">
+                     <img src="./picutue/pic10.jpg" alt="">
+      </div>
+
+      
+        <button class="arrow-right" onclick="moveRight()">❯</button>
+ </div>
+
+
+</div>
+
+
+<!-- ---------------------------------1st scrooll end ------------------------------------>
+
+
+<div class="scroll-container">
+
+ <h5>More items to consider <a href="#">see more</a></h5>
+
+
+ <div class="scroll-wapper">
+
+    <button class="arrow-left" onclick="moveLeft2()">❮</button>
+
+      <div class="scroll-img2">
+
+        <img src="./picutue/pic1.jpg" alt="">
+         <img src="./picutue/pic2.jpg" alt="">
+          <img src="./picutue/pic3.jpg" alt="">
+           <img src="./picutue/pic4.jpg" alt="">
+            <img src="./picutue/pic5.jpg" alt="">
+             <img src="./picutue/pic6.jpg" alt="">
+              <img src="./picutue/pic7.jpg" alt="">
+               <img src="./picutue/pic8.jpg" alt="">
+                <img src="./picutue/pic9.jpg" alt="">
+                 <img src="./picutue/pic10.jpg" alt="">
+                  <img src="./picutue/pic10.jpg" alt="">
+                   <img src="./picutue/pic10.jpg" alt="">
+                    <img src="./picutue/pic10.jpg" alt="">
+                     <img src="./picutue/pic10.jpg" alt="">
+      </div>
+
+      
+        <button class="arrow-right" onclick="moveRight2()">❯</button>
+ </div>
+
+
+</div>
+
+<!-- ------------------------------------slide bar end ------------------------->
+
+
+<div class="Main-box2">
+
+         <div class="box1">
+
+
+        <span>Gear up to get fit</span>
+
+        <div class="nested-box1">
+          
+        <div>
+          <img width="130px" height="110px" src="./picutue/cartimg1.jpg" alt=""> 
+          <p>clothing</p>
+        </div>
+
+
+          <div>
+          <img width="130px" height="110px" src="./picutue/cartimg2.jpg" alt="">
+          <p>Trackers</p>
+         </div>
+
+      
+      </div>
+         
+
+      <div class="nested-box1">
+  
+        <div>
+          <img width="130px" height="110px" src="./picutue/cartimg3.jpg" alt="">
+          <p>Equipment</p>
+        </div>
+        <div>
+          <img width="130px" height="110px" src="./picutue/cartimg4.jpg" alt="">
+          <p>Deals</p>
+        </div>
+
+     </div>
+
+
+     <a href="#">Expolre more gifts</a> 
+
+
+
+      </div>
+
+
+           <!-- cart no1 -------------------------------- -->
+
+     
+        
+       <div class="box1">
+
+
+        <span>Shop Father's Day deals</span>
+
+        <div class="nested-box1">
+          
+        <div>
+          <img width="130px" height="110px" src="./picutue/a.jpg" alt=""> 
+          <p>appreal</p>
+        </div>
+
+
+          <div>
+          <img width="130px" height="110px" src="./picutue/b.jpg" alt="">
+          <p>personal care</p>
+         </div>
+
+      
+      </div>
+         
+
+      <div class="nested-box1">
+  
+        <div>
+          <img width="130px" height="110px" src="./picutue/c.jpg" alt="">
+          <p>Tech</p>
+        </div>
+        <div>
+          <img width="130px" height="110px" src="./picutue/d.jpg" alt="">
+          <p>shoes</p>
+        </div>
+
+     </div>
+
+
+     <a href="#">Expolre more gifts</a> 
+
+
+
+      </div>
+
+        <!-- cart no 2 ------------------------------------------------ -->
+
+
+
+
+
+       
+          
+       <div class="box1">
+
+
+        <span>Fashion trends you like</span>
+
+        <div class="nested-box1">
+          
+        <div>
+          <img width="130px" height="110px"  src="./picutue/aa.jpg" alt=""> 
+          <p>Dreses</p>
+        </div>
+
+
+          <div>
+          <img  width="130px" height="110px" src="./picutue/bb.jpg" alt="">
+          <p>Knits</p>
+         </div>
+
+      
+      </div>
+         
+
+      <div class="nested-box1">
+  
+        <div>
+          <img width="130px" height="110px" src="./picutue/cc.jpg" alt="">
+          <p>jeckets</p>
+        </div>
+        <div>
+          <img width="130px" height="110px" src="./picutue/dd.jpg" alt="">
+          <p>jewelry</p>
+        </div>
+
+     </div>
+
+
+     <a href="#">Explore more</a> 
+
+
+
+      </div>
+
+
+
+
+      <!-- cart no 3------------------------------------------------------ -->
+
+        <div class="box1">
+
+
+        <span class="spanlast">Easy updates for elevated spaces</span>
+
+        <div class="nested-box1">
+          
+        <div>
+          <img width="130px" height="110px" src="./picutue/aaa.jpg" alt=""> 
+          <p>basket & hampers</p>
+        </div>
+
+
+          <div>
+          <img width="130px" height="110px" src="./picutue/bbb.jpg" alt="">
+          <p>hardware</p>
+         </div>
+
+      
+      </div>
+         
+
+      <div class="nested-box1">
+  
+        <div>
+          <img width="130px" height="110px"  src="./picutue/ccc.jpg" alt="">
+          <p>accent furniture</p>
+        </div>
+        <div>
+          <img width="130px" height="110px" src="./picutue/ddd.jpg" alt="">
+          <p>wallpaper & piant</p>
+        </div>
+
+     </div>
+
+
+     <a href="#">shops home products</a> 
+
+
+
+      </div>
+
+</div>
+
+
+
+<!------------------------------------------ cart end ----------------------------------------------------------->
+
+
+
+
+<div class="scroll-container">
+
+ <h5>More items to consider <a href="#">see more</a></h5>
+
+
+ <div class="scroll-wapper">
+
+    <button class="arrow-left" onclick="moveLeft3()">❮</button>
+
+      <div class="scroll-img3">
+
+        <img src="./picutue/pic1.jpg" alt="">
+         <img src="./picutue/pic2.jpg" alt="">
+          <img src="./picutue/pic3.jpg" alt="">
+           <img src="./picutue/pic4.jpg" alt="">
+            <img src="./picutue/pic5.jpg" alt="">
+             <img src="./picutue/pic6.jpg" alt="">
+              <img src="./picutue/pic7.jpg" alt="">
+               <img src="./picutue/pic8.jpg" alt="">
+                <img src="./picutue/pic9.jpg" alt="">
+                 <img src="./picutue/pic10.jpg" alt="">
+                  <img src="./picutue/pic10.jpg" alt="">
+                   <img src="./picutue/pic10.jpg" alt="">
+                    <img src="./picutue/pic10.jpg" alt="">
+                     <img src="./picutue/pic10.jpg" alt="">
+      </div>
+
+      
+        <button class="arrow-right" onclick="moveRight3()">❯</button>
+ </div>
+
+
+</div>
+
+
+<!-- 
+-----------------------------------------------------last scroller -->
+
+
+<div class="scroll-container">
+
+ <h5>Best Sellers in Computers & Accessorie<a href="#">see more</a></h5>
+
+
+ <div class="scroll-wapper">
+
+    <button class="arrow-left" onclick="moveLeft4()">❮</button>
+
+      <div class="scroll-img4">
+
+        <img src="./picutue/last1.jpg" alt="">
+         <img src="./picutue/last2.jpg" alt="">
+          <img src="./picutue/last3.jpg" alt="">
+           <img src="./picutue/last4.jpg" alt="">
+            <img src="./picutue/last5.jpg" alt="">
+             <img src="./picutue/pic6.jpg" alt="">
+              <img src="./picutue/last7.jpg" alt="">
+               <img src="./picutue/last8.jpg" alt="">
+                <img src="./picutue/last9.jpg" alt="">
+                 <img src="./picutue/last10.jpg" alt="">
+                  <img src="./picutue/mini1.jpg" alt="">
+                   <img src="./picutue/last12.jpg" alt="">
+                    <img src="./picutue/last13.jpg" alt="">
+                   
+      </div>
+
+      
+        <button class="arrow-right" onclick="moveRight4()">❯</button>
+ </div>
+
+
+</div>
+
+
+
+
+<!----------------------------------- all cart scroll end ----------------------------------------------->
+
+
+<hr>
+<div class="Thirdlast-footar">
+
+  <h2>See personalized recommendations</h2>
+  <button class="btnfootar">Sign in</button>
+  <p>new customer <a href="#">start here</a></p>
+
+</div>
+<hr>
+
+<div class="backtotop">
+  <p>Back to top</p>
+</div>
+
+
+<!------------------------------------ 3rdlastfooter end --------------------------------------------->
+
+<div class="background-color-div">
+
+<div class="secondlastfooter">
+
+
+    <div>
+      <h5>Get to Know Us</h5>
+      <ul>
+        <li>Careers</li>
+        <li>Blog</li>
+        <li>About Amazon</li>
+        <li>Investor Relations</li>
+        <li>Amazon Devices</li>
+        <li>Amazon Science</li>
+      </ul>
+    </div>
+
+
+
+
+
+    <div>
+      <h5>Make Money with Us</h5>
+      <ul>
+        <li>Sell products on Amazon</li>
+        <li>Sell on Amazon Business</li>
+        <li>Sell apps on Amazon</li>
+        <li>Become an Affiliate</li>
+        <li>Advertise Your Products</li>
+        <li>Self-Publish with Us</li>
+        <li>Host an Amazon Hub</li>
+        <li>See More Make Money with Us</li>
+      </ul>
+    </div>
+
+
+
+
+
+    <div>
+      <h5>Amazon Payment Products</h5>
+      <ul>
+        <li>Amazon Business Card</li>
+        <li>Shop with Points</li>
+        <li>Reload Your Balance</li>
+        <li>Amazon Currency Converter</li>
+    </ul>
+  </div>
+
+
+  <div>
+    <h5>Let Us Help You</h5>
+    <ul>
+      <li>Amazon and COVID-19</li>
+      <li>Your Account</li>
+      <li>Your Orders</li>
+      <li>Shipping Rates & Policies</li>
+      <li>Returns & Replacements</li>
+      <li>Manage Your Content and Devices</li>
+      <li>Help</li>
+    </ul>
+  </div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="amazone-logo-flag1">
+
+
+      
+  <img src="./picutue/Screenshot 2026-05-24 212440.png" alt="">
+
+  <button class="btn-flg"><i class="fa-solid fa-globe"></i> English </button>
+
+   <button class="btn-flg"><span>PKR</span> Pakistani Rupees </button>
+
+    <button class="btn-flg"><img width="20" height="20" src="./picutue/206626.png" alt=""> United States</button>
+    
+</div>
+
+
+<!-- ---------------------------------------------last footer start ------------------------------------->
+
+
+<div class="last-footar0"> 
+<div class="last-footar">
+
+
+        <div>
+          <ul>
+            <li><b>Amazon Music</b></li>
+            <li>Stream millions</li>
+            <li>of songs</li>
+          </ul>
+        </div>
+
+       
+
+        <div>
+          <ul>
+              <li><b>Amazon Ads</b></li>
+              <li>Reach customers</li>
+              <li>wherever they</li>
+              <li>spend their time</li>
+          </ul>
+        </div>
+
+
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+
+
+        <div>
+      <ul>
+        <li><b>6pm</b></li>
+        <li>Score deals</li>
+        <li>on fashion brands</li>
+        </ul>
+      </div>
+
+
+
+
+</div>
+
+
+</div>
+
+
+<div class="endtext">
+        
+    <ul class="endlist">
+       <li>Conditions of Use</li>
+       <li>Privacy Notice</li>
+       <li>Consumer Health Data Privacy Disclosure</li>
+       <li>Your Ads Privacy Choices</li>
+    </ul>
+</div>
+
+<div class="endtext1">
+  <ul>
+    <li>© 1996-2026, Amazon.com, Inc. or its affiliates</li>
+  </ul>
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
